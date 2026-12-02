@@ -2,13 +2,13 @@
 
 > **Read-only archive of released versions of gautambjain/autolink.** Not for installation: use [Packagist](https://packagist.org/packages/gautambjain/autolink) or the [upstream repository](https://github.com/gautambjain/autolink).
 
-**0** versions archived · Latest: [`1.0`](https://github.com/flarchive/gautambjain-autolink/tree/archive/v1.0) · License: `MIT` · Flarum: `^2.0.0`
+**1** versions archived · Latest: [`1.0`](https://github.com/flarchive/gautambjain-autolink/tree/archive/v1.0) · License: `MIT` · Flarum: `^2.0.0`
 
 ## Archived Versions
 
 | Version | Released | Flarum | Source |
 |---|---|---|---|
-| — | — | — | — |
+| `1.0` | 2026-12-02 | `^2.0.0` | [Browse](https://github.com/flarchive/gautambjain-autolink/tree/archive/v1.0) |
 
 Catalog entry: [packages/gautambjain-autolink.json](https://github.com/flarchive/archive-index/blob/main/packages/gautambjain-autolink.json)
 
